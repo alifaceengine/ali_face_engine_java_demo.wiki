@@ -7,3 +7,8 @@ Welcome to the ali_face_engine_java_demo wiki!
 FaceRecognizeDemo: 1:N demo  
 FaceVerifyDemo: 1:1 demo  
 FaceDetectDemo: face detect demo  
+FaceRecognize_RTSP_Demo: 1:N rtsp demo with ui  
+FaceRecognize_RTSP_NoUI_Demo: 1:N rtsp demo without ui  
+# Support RTSP
+please install vlc media player first before run rtsp demos.  
+The rtsp demos depend on vlc libs. 
