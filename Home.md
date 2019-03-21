@@ -10,5 +10,6 @@ FaceDetectDemo: face detect demo
 FaceRecognize_RTSP_Demo: 1:N rtsp demo with ui  
 FaceRecognize_RTSP_NoUI_Demo: 1:N rtsp demo without ui  
 # Support RTSP
-please install vlc media player first before run rtsp demos.  
-The rtsp demos depend on vlc libs. 
+Please install vlc media player first before run rtsp demos.  
+The rtsp demos depend on vlc libs.  
+Down vlc media player:https://www.videolan.org/
